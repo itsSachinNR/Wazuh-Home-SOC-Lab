@@ -1,0 +1,11 @@
+<!-- Windows agent: C:\Program Files (x86)\ossec-agent\ossec.conf
+     Add this line inside the existing <syscheck> block, then restart the
+     "Wazuh" service from an elevated PowerShell:  Restart-Service WazuhSvc -->
+<directories realtime="yes">C:\Impdata</directories>
+
+<!-- Sysmon events are forwarded with a localfile entry like this
+     (inside <ossec_config>, outside <syscheck>): -->
+<localfile>
+  <location>Microsoft-Windows-Sysmon/Operational</location>
+  <log_format>eventchannel</log_format>
+</localfile>
