@@ -37,6 +37,10 @@ flowchart LR
 
 All VMs use bridged networking on the same LAN. Build steps are in [docs/setup-guide.md](docs/setup-guide.md).
 
+The Windows victim (`Soc-Windows`) reporting as an active agent:
+
+![Soc-Windows agent active](screenshots/02-agents-active.png)
+
 ## Log sources
 
 - Windows Security log and Sysmon (Operational) from the Windows agent
@@ -154,8 +158,29 @@ Panels: top alerts by rule description, top 10 MITRE ATT&CK techniques, alerts b
 ├── docs/
 │   ├── setup-guide.md
 │   └── triage-playbook-ssh-brute-force.md
+├── media/          # demo GIFs
 └── screenshots/
 ```
+
+## Demo recordings
+
+Short screen recordings (converted to GIFs) of the lab in action.
+
+**Windows endpoint overview: agent active, MITRE tactics, vulnerability detection and CIS configuration assessment**
+
+![Endpoint overview](media/00-endpoint-overview-agent-active.gif)
+
+**File integrity monitoring: a deleted-file alert in real time mode, with hashes, owner and permissions**
+
+![FIM deleted event detail](media/01-fim-deleted-event-detail.gif)
+
+**Rule 100002: new user created, followed by related alerts (account discovery with `net.exe`, group change, account deleted)**
+
+![Rule 100002 alert chain](media/02-rule-100002-new-user-alert-chain.gif)
+
+**Dashboard walkthrough: top alerts, MITRE ATT&CK techniques, severity, agent status, failed logons, FIM**
+
+![Dashboard walkthrough](media/03-dashboard-walkthrough.gif)
 
 ## Author
 
