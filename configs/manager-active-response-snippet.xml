@@ -1,0 +1,11 @@
+<!-- Add inside the main <ossec_config> block of /var/ossec/etc/ossec.conf
+     on the Wazuh manager (Ubuntu server).
+     The firewall-drop command is already defined in the default config.
+     Optional: add your admin machine's IP as <white_list> inside <global>
+     so a test can never block you. -->
+<active-response>
+  <command>firewall-drop</command>
+  <location>local</location>
+  <rules_id>100001,5763</rules_id>
+  <timeout>180</timeout>
+</active-response>
